@@ -4,14 +4,7 @@ Projet de développement d'une plateforme web de gestion des étudiants et de le
 
 ---
 
-## 👥 Membres de l'équipe
 
-| Nom                       | Rôle                        |
-|--------------------------|-----------------------------|
-| AHOSSA Mahouna Siméon    | Développeur Backend (Flask) |
-| HOUNVO Sègbédé Modeste   | Développeur Frontend (HTML/CSS/JS) |
-
----
 
 ## 📌 Objectifs du projet
 
